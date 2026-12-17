@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>あおぞらクリニック</title>
+    <!-- リセットCSS -->
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+    <div class="header-inner">
+        <a href="#home" class="site-logo">
+        <img class="logo-img" src="img/logo.png" alt="あおぞらクリニックのロゴ">
+        <span class="logo-text-group">
+            <span class="logo-sub">内科 / 循環器内科 / 呼吸器内科</span>
+            <span class="logo-title">あおぞらクリニック</span>
+        </span>
+        </a>
+
+        <button type="button" class="hamburger-btn" aria-label="メニューを開く" aria-expanded="false" aria-controls="global-nav">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav id="global-nav" class="global-nav" aria-label="メインメニュー">
+        <ul class="nav-list">
+            <li><a href="#home"><span class="nav-ja">HOME</span></a></li>
+            <li><a href="#about"><span class="nav-ja">クリニック紹介</span><span class="nav-en">Clinic</span></a></li>
+            <li><a href="#first-visit"><span class="nav-ja">初めての方へ</span><span class="nav-en">First Visit</span></a></li>
+            <li><a href="#services"><span class="nav-ja">診療案内</span><span class="nav-en">Medical Services</span></a></li>
+            <li><a href="#access"><span class="nav-ja">アクセス・診療時間</span><span class="nav-en">Access</span></a></li>
+            <li><a href="#news"><span class="nav-ja">お知らせ</span><span class="nav-en">News</span></a></li>
+        </ul>
+        </nav>
+    </div>
+    </header>
+    <section id="home" class="hero">
+        <div class="hero-slides">
+            <img src="img/reception.jpg" alt="受付" class="hero-img is-active">
+            <img src="img/doctor.jpeg" alt="医者" class="hero-img">
+            <img src="img/specialty.jpeg" alt="専門" class="hero-img">
+        </div>
+
+        <div class="hero-inner">
+            <p class="hero-lead">地域の皆さまが<br>安心して通える「かかりつけ医」</p>
+        </div>
+    </section>
+    <section id="about" class="clinic-about">
+        <div class="section-inner">
+            <h2>クリニックの紹介</h2>
+
+            <div class="about-block">
+                <div class="point-list">
+                    <article class="point-item">
+                        <div class="point-img">
+                            <img src="img/feature1.jpeg" alt="丁寧な診療の画像">
+                        </div>
+                        <div class="point-content">
+                            <div class="point-header">
+                                <h4>丁寧な診療</h4>
+                            </div>
+                            <div class="point-body">
+                                <p>当院では、内科・循環器内科・呼吸器内科の専門知識を活かし、急な発熱や風邪といった日常的な体調不良から、高血圧・糖尿病・脂質異常症などの生活習慣病、長引く咳や息切れまで幅広く診療を行っております。</p>
+                                <p>また、自覚症状が乏しいまま進行しやすい心臓や肺の病気に対しても、丁寧な問診と的確な診断で早期発見に努めています。</p>
+                                <p>医療の世界は日々進歩しております。これまでに培った経験と最新の知見を融合させ、患者様お一人おひとりの生活背景に寄り添った治療をご提案できるよう、医師・スタッフ一同日々研鑽を重ねております。</p>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="point-item">
+                        <div class="point-img">
+                            <img src="img/feature2.jpeg" alt="充実した施設の画像">
+                        </div>
+                        <div class="point-content">
+                            <div class="point-header">
+                                <h4>充実した施設</h4>
+                            </div>
+                            <div class="point-body">
+                                <p>質の高い医療をご提供するためには、医師の診断力だけでなく、それを支える院内設備の充実も欠かせません。</p>
+                                <p>当院では、レントゲン撮影装置や心電図、超音波（エコー）検査機器、呼吸機能検査機器、迅速血液検査装置などを院内に完備しており、受診当日にスムーズな検査と結果のご説明が可能です。</p>
+                                <p>さらに、院内の衛生管理と感染対策を徹底するとともに、ご高齢の方や車いすをご利用の方も安心してお過ごしいただけるバリアフリー設計を採用しております。常に患者様にとっての最善を念頭に置き、安全で快適な診療環境を整えております。</p>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="point-item">
+                        <div class="point-img">
+                            <img src="img/feature3.jpeg" alt="安心感がある画像">
+                        </div>
+                        <div class="point-content">
+                            <div class="point-header">
+                                <h4>地域に寄り添う安心感</h4>
+                            </div>
+                            <div class="point-body">
+                                <p>地域の皆さまにとって最も身近な「かかりつけ医」として、ちょっとした体調の変化や健康診断の結果についても気軽にご相談いただける温かいクリニックを目指しております。</p>
+                                <p>診察の際には専門用語をなるべく使わず、お身体の状態や今後の治療方針、お薬の役割について、ご納得いただけるまで分かりやすく丁寧にご説明することを大切にしております。</p>
+                                <p>また、より高度な精密検査や入院治療が必要と判断した場合には、地域の基幹病院と速やかに連携しご紹介する体制を整えております。ご家族皆さまの健康を末永くお守りするパートナーとして、どうぞ安心してご来院ください。</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+            <div class="about-block">
+                <div class="greeting-box">
+                    <h3>院長のご挨拶</h3>
+                    <div class="greeting-img">
+                        <img src="" alt="">
+                    </div>
+                    <div class="greeting-text">
+                        <h4>
+                            地域の皆さまの健康を第一に<br>
+                            安心して通えるかかりつけ医を目指して
+                        </h4>
+                        <p>当院では、私の専門である循環器内科・呼吸器内科の診療において、これまでの大学病院や基幹病院での経験を活かした質の高い医療をご提供するとともに、心臓や肺の病気の早期発見・早期治療のための最新の検査機器を多数、導入しております。</p>
+                        <p>大きな病院へ行かなければ受けられなかったような専門的な検査や診断を身近な地域でご提供するだけでなく、急な発熱や風邪、高血圧や糖尿病といった生活習慣病まで、さまざまな内科疾患に対応しております。</p>
+                        <p>いつまでもご自身の足で歩き、ご家族やお孫さんと笑顔で毎日を過ごせるよう、皆さまのお身体の健康維持のためのかかりつけ医として地域に根付いたクリニックになるべく、尽力させていただきます。</p>
+                        <p>お身体のことで少しでも気になることや不安がありましたら、どうぞお気軽にご相談ください。</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-block">
+                <div id="access" class="section-access">
+                    <div class="section-inner">
+                        <h2 class="section-title">アクセス・診療時間</h2>
+
+                        <div class="access-container">
+                        <!-- 左カラム：クリニック基本情報（<dl>リスト） -->
+                        <div class="access-left">
+                            <div class="access-logo">
+                                <img src="img/logo.png" alt="あおぞらクリニックのロゴ" class="access-logo-img">
+                                <p class="clinic-name">あおぞらクリニック</p>
+                            </div>
+
+                            <dl class="access-dl">
+                            <div class="access-dl-item">
+                                <dt>住所</dt>
+                                <dd>
+                                〒000-0000<br>
+                                〇〇〇〇〇〇〇〇〇〇〇〇
+                                </dd>
+                            </div>
+
+                            <div class="access-dl-item">
+                                <dt>お電話</dt>
+                                <dd class="tel-number">058-000-0000</dd>
+                            </div>
+
+                            <div class="access-dl-item">
+                                <dt>診療科目</dt>
+                                <dd>内科・循環器内科・呼吸器内科</dd>
+                            </div>
+
+                            <div class="access-dl-item">
+                                <dt>駐車場</dt>
+                                <dd>
+                                <span class="parking-badge">P</span>
+                                専用駐車場あり（10台）
+                                </dd>
+                            </div>
+
+                            <div class="access-dl-item">
+                                <dt>アクセス</dt>
+                                <dd>〇〇駅からバスで約10分、〇〇バス停下車 徒歩3分</dd>
+                            </div>
+                            </dl>
+                        </div>
+
+                        <!-- 右カラム：地図 ＋ 診療時間表 -->
+                        <div class="access-right">
+                            <div class="access-map">
+                            <img src="img/map.jpeg" alt="あおぞらクリニック 周辺地図">
+                            </div>
+
+                            <div class="hours-box">
+                            <h3 class="hours-title">診療時間</h3>
+                            <table class="hours-table">
+                                <thead>
+                                <tr>
+                                    <th>診療時間</th>
+                                    <th>月</th>
+                                    <th>火</th>
+                                    <th>水</th>
+                                    <th>木</th>
+                                    <th>金</th>
+                                    <th>土</th>
+                                    <th>日</th>
+                                </tr>
+                                </thead>
+                                <tbody>
+                                <tr>
+                                    <th>9:00〜12:00</th>
+                                    <td>○</td>
+                                    <td>○</td>
+                                    <td>○</td>
+                                    <td>○</td>
+                                    <td>○</td>
+                                    <td>○</td>
+                                    <td>／</td>
+                                </tr>
+                                <tr>
+                                    <th>15:00〜18:00</th>
+                                    <td>○</td>
+                                    <td>○</td>
+                                    <td>／</td>
+                                    <td>○</td>
+                                    <td>○</td>
+                                    <td>／</td>
+                                    <td>／</td>
+                                </tr>
+                                </tbody>
+                            </table>
+                            <p class="hours-note">休診日：日曜・祝日</p>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="first-visit" class="first-visit">
+        <div class="section-inner">
+            <h2>
+                <span>初めての方へ</span>
+                当院のご利用案内
+            </h2>
+
+            <p>当院では、地域の皆さまに安心して受診していただけるよう、丁寧で分かりやすいご案内を心がけております。ご来院の際は以下をご確認ください。</p>
+
+            <div class="bring-box">
+                <h3>ご来院時にお持ちいただくもの</h3>
+                <!-- ulタグは箇条書き(・) -->
+                <ul class="bring-list">
+                    <li>
+                        <h4>
+                            身分証明書
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="2" y="5" width="20" height="14" rx="2" />
+                                <circle cx="8" cy="11" r="2" />
+                                <path d="M5.5 16c.5-1.5 1.8-2 2.5-2s2 .5 2.5 2" />
+                                <line x1="14" y1="10" x2="19" y2="10" />
+                                <line x1="14" y1="14" x2="18" y2="14" />
+                            </svg>
+                        </h4>
+                        <p>受付にてご提示ください。月に一度確認をお願いしております。</p>
+                    </li>
+                    <li>
+                        <h4>
+                            お薬手帳
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 4h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1z" />
+                                <line x1="8" y1="4" x2="8" y2="20" />
+                                <line x1="13.5" y1="9.5" x2="13.5" y2="14.5" />
+                                <line x1="11" y1="12" x2="16" y2="12" />
+                            </svg>
+                        </h4>
+                        <p>現在服用中のお薬がある方はお持ちください</p>
+                    </li>
+                    <li>
+                        <h4>
+                            紹介状
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z" />
+                                <polyline points="14 3 14 9 20 9" />
+                                <line x1="8" y1="13" x2="16" y2="13" />
+                                <line x1="8" y1="17" x2="13" y2="17" />
+                            </svg>
+                        </h4>
+                        <p>お持ちの方は受付へ合わせてご提出ください。</p>
+                    </li>
+                </ul>
+            </div>
+            <div class="flow-box">
+                <h3>初診時の受診の流れ</h3>
+                <!-- olタグは順序ありリスト(1.2.3) -->
+                <ol class="flow-list">
+                    <li>
+                        <div class="flow-step">
+                            <span>STEP 1</span>
+                            <strong>1</strong>
+                        </div>
+                        <h4>受付</h4>
+                        <p>受付・問診表記入</p>
+                    </li>
+                    <svg class="flow-arrow" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <polygon points="8,5 19,12 8,19" />
+                    </svg>
+                    <li>
+                        <div class="flow-step">
+                            <span>STEP 2</span>
+                            <strong>2</strong>
+                        </div>
+                        <h4>待合室</h4>
+                        <p>お名前を呼びます</p>
+                    </li>
+                    <svg class="flow-arrow" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <polygon points="8,5 19,12 8,19" />
+                    </svg>
+                    <li>
+                        <div class="flow-step">
+                            <span>STEP 3</span>
+                            <strong>3</strong>
+                        </div>
+                        <h4>診察</h4>
+                        <p>医師による診察</p>
+                    </li>
+                    <svg class="flow-arrow" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <polygon points="8,5 19,12 8,19" />
+                    </svg>
+                    <li>
+                        <div class="flow-step">
+                            <span>STEP 4</span>
+                            <strong>4</strong>
+                        </div>
+                        <h4>会計</h4>
+                        <p>お薬の受け取り・精算</p>
+                    </li>
+                </ol>
+            </div>
+        </div>
+    </section>
+    <section id="services" class="medical-services">
+        <div class="section-inner">
+            <h2>
+                <span>診療案内</span>
+                当院の診療内容
+            </h2>
+
+            <p>日常的な体調不良から専門的な診療、健康診断や各種予防接種まで幅広く対応しております。</p>
+
+            <!-- 上段：3つの診療科（3列） -->
+            <div class="service-dept-list">
+                <article class="service-dept-card">
+                    <div class="service-card-head">
+                        <h3>内科</h3>
+                        <svg class="service-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3" />
+                            <path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4" />
+                            <circle cx="20" cy="10" r="2" />
+                        </svg>
+                    </div>
+                    <p>風邪や急な発熱、腹痛などの日常的な体調不良から、高血圧・糖尿病・脂質異常症などの生活習慣病まで幅広く診療いたします。</p>
+                    <ul class="symptom-list">
+                        <li>発熱・のどの痛み・体調不良</li>
+                        <li>腹痛・吐き気・胃腸の不調</li>
+                        <li>高血圧・糖尿病・脂質異常症</li>
+                    </ul>
+                </article>
+
+                <article class="service-dept-card">
+                    <div class="service-card-head">
+                        <h3>循環器内科</h3>
+                        <svg class="service-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                        </svg>
+                    </div>
+                    <p>心臓や血管に関わる病気の診断・治療を行います。動悸や息切れ、胸の違和感など、気になる症状があればお早めにご相談ください。</p>
+                    <ul class="symptom-list">
+                        <li>動悸・脈の乱れ・息切れ</li>
+                        <li>胸の痛み・圧迫感・むくみ</li>
+                        <li>心電図異常・血圧管理のご相談</li>
+                    </ul>
+                </article>
+
+                <article class="service-dept-card">
+                    <div class="service-card-head">
+                        <h3>呼吸器内科</h3>
+                        <svg class="service-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M12 3v9" />
+                            <path d="M12 12c-3.5 0-6 2.2-6 5.5 0 1.8 1.2 3 2.8 3 1.3 0 2.2-.8 3.2-2.2" />
+                            <path d="M12 12c3.5 0 6 2.2 6 5.5 0 1.8-1.2 3-2.8 3-1.3 0-2.2-.8-3.2-2.2" />
+                        </svg>
+                    </div>
+                    <p>長引く咳や痰、呼吸のしづらさなど、気管支や肺に関する症状を専門的に診察いたします。睡眠時の呼吸のお悩みもご相談いただけます。</p>
+                    <ul class="symptom-list">
+                        <li>2週間以上続く咳・痰がからむ</li>
+                        <li>階段や坂道での息切れ・喘息</li>
+                        <li>いびき・日中の強い眠気</li>
+                    </ul>
+                </article>
+            </div>
+
+            <!-- 下段：健康診断・各種予防接種（2列） -->
+            <div class="service-sub-list">
+                <div class="service-sub-box">
+                    <div class="service-card-head">
+                        <h3>健康診断</h3>
+                        <svg class="service-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+                            <rect x="8" y="2" width="8" height="4" rx="1" />
+                            <line x1="8" y1="11" x2="16" y2="11" />
+                            <line x1="8" y1="15" x2="13" y2="15" />
+                        </svg>
+                    </div>
+                    <p>地域の特定健診や企業の定期健康診断、各種自費健診に対応しております。生活習慣病の早期発見や日々の健康管理にお役立てください。</p>
+                    <p class="service-note">※事前にお電話にてご予約をお願いいたします。</p>
+                </div>
+
+                <div class="service-sub-box">
+                    <div class="service-card-head">
+                        <h3>各種予防接種</h3>
+                        <svg class="service-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="m18 2 4 4" />
+                            <path d="m17 7 3-3" />
+                            <path d="M19 9 8.7 19.3c-1 1-2.5 1-3.4 0l-.6-.6c-1-1-1-2.5 0-3.4L15 5" />
+                            <path d="m9 11 4 4" />
+                            <path d="m5 19-3 3" />
+                            <path d="m14 4 6 6" />
+                        </svg>
+                    </div>
+                    <p>インフルエンザワクチンや肺炎球菌ワクチンをはじめ、各種定期接種・任意接種を行っております。接種時期や対象についてはお気軽にお問い合わせください。</p>
+                    <p class="service-note">※ワクチンの在庫確認のため、事前予約制となります。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="news" class="clinic-news">
+        <div class="section-inner">
+            <h2>お知らせ</h2>
+
+            <ul class="news-list">
+                <li>
+                    <div class="news-header">
+                        <div class="news-meta">
+                            <time class="news-date" datetime="2026-11-10">2026.11.10</time>
+                            <span class="news-tag is-important">休診</span>
+                        </div>
+                        <h3>年末年始の休診日のお知らせ（12月29日〜1月3日）</h3>
+                    </div>
+                    <p class="news-detail">誠に勝手ながら、12月29日（火）午後から1月3日（日）まで年末年始の休診とさせていただきます。お薬の処方をご希望の方は、お早めにご来院ください。</p>
+                </li>
+
+                <li>
+                    <div class="news-header">
+                        <div class="news-meta">
+                            <time class="news-date" datetime="2026-10-15">2026.10.15</time>
+                            <span class="news-tag">ご案内</span>
+                        </div>
+                        <h3>インフルエンザ・新型コロナワクチンの予防接種を開始しました</h3>
+                    </div>
+                    <p class="news-detail">65歳以上の定期接種および一般の方の予防接種を受け付けております。お電話にてご予約のうえお越しください。</p>
+                </li>
+
+                <li>
+                    <div class="news-header">
+                        <div class="news-meta">
+                            <time class="news-date" datetime="2026-09-20">2026.09.20</time>
+                            <span class="news-tag">駐車場</span>
+                        </div>
+                        <h3>第二駐車場のご案内看板を新しく設置いたしました</h3>
+                    </div>
+                    <p class="news-detail">敷地内駐車場（7台）が満車の際は、徒歩1分の第二駐車場をご利用ください。青色の「あおぞらクリニック」の看板が目印です。</p>
+                </li>
+
+                <li>
+                    <div class="news-header">
+                        <div class="news-meta">
+                            <time class="news-date" datetime="2026-08-01">2026.08.01</time>
+                            <span class="news-tag">ご案内</span>
+                        </div>
+                        <h3>あおぞらクリニックのホームページを開設いたしました</h3>
+                    </div>
+                    <p class="news-detail">地域の皆さまに診療時間や駐車場のご案内などを分かりやすくお伝えできるよう、ホームページを開設いたしました。</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-main">
+                <div class="footer-info">
+                    <a href="#home" class="footer-logo">
+                        <img src="img/logo.png" alt="あおぞらクリニックのロゴ" class="footer-logo-img">
+                        <span class="footer-logo-text">
+                            <span class="footer-logo-sub">内科 / 循環器内科 / 呼吸器内科</span>
+                            <span class="footer-logo-title">あおぞらクリニック</span>
+                        </span>
+                    </a>
+                    <p class="footer-address">
+                        〒000-0000 〇〇〇〇〇〇〇〇〇〇〇〇<br>
+                        TEL：058-000-0000
+                    </p>
+                </div>
+
+                <nav class="footer-nav" aria-label="フッターメニュー">
+                    <ul>
+                        <li><a href="#home">HOME</a></li>
+                        <li><a href="#about">クリニック紹介</a></li>
+                        <li><a href="#first-visit">初めての方へ</a></li>
+                        <li><a href="#services">診療案内</a></li>
+                        <li><a href="#access">アクセス・診療時間</a></li>
+                        <li><a href="#news">お知らせ</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 あおぞらクリニック All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
